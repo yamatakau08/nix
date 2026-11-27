@@ -29,10 +29,4 @@
 
   # ~/.config/fish/functions ディレクトリ全体を管理
   #home.file.".config/fish/functions".source = ./.config/fish/functions;
-
-  # enable fzf
-  programs.fzf = {
-    enable = true;
-    enableFishIntegration = true;
-  };
 }

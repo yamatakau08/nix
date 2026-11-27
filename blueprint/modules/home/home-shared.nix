@@ -27,6 +27,7 @@
     ./yt-dlp.nix
 
     ./hunspell.nix # for Emacs ispell
+    ./fzf.nix
   ]
   ++ lib.optionals osConfig.nixpkgs.hostPlatform.isLinux [
     ./anki.nix
