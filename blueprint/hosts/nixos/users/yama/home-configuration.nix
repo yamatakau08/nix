@@ -29,5 +29,7 @@
     ./jq.nix
     ./wl-screenrec.nix
     ./slurp.nix
+
+    ./audacity.nix
   ];
 }
