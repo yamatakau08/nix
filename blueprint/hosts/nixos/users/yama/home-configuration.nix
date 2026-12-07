@@ -31,6 +31,5 @@
     ./slurp.nix
 
     ./audacity.nix
-    ./starship.nix
   ];
 }

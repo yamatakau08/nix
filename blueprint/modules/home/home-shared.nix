@@ -28,6 +28,7 @@
 
     ./hunspell.nix # for Emacs ispell
     ./fzf.nix
+    ./starship.nix
   ]
   ++ lib.optionals osConfig.nixpkgs.hostPlatform.isLinux [
     ./anki.nix
