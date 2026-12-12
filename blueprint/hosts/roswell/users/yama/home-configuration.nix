@@ -25,6 +25,8 @@
     ./dbeaver-bin.nix
 
     ./ffmpeg.nix
+
+    ./ollama.nix
   ];
 
   programs.nix-index-database.comma.enable = true; # for comma
