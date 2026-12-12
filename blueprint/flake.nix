@@ -1,5 +1,5 @@
 {
-  description = "Sharing home-manager modules between nixos and darwin";
+  description = "NixOS and nix-darwin configurations with blueprint";
 
   # Add all your dependencies here
   inputs = {
