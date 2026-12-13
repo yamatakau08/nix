@@ -6,7 +6,7 @@ let
   # 依存せず、md-to-pdf 自身が google-chrome を依存として引き込むため確実)。
   # 実体バイナリの位置が darwin と linux で異なるので分岐する。
   chromePath =
-    if pkgs.stdenv.isDarwin then
+    if pkgs.stdenv.hostPlatform.isDarwin then
       "${pkgs.google-chrome}/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
     else
       "${pkgs.google-chrome}/bin/google-chrome-stable";
