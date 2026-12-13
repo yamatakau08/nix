@@ -10,7 +10,6 @@
       output =   "%(title)s.%(ext)s";
     };
     extraConfig = ''
-       -t mp4
     '';
   };
 }
