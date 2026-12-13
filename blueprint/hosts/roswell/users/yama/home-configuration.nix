@@ -26,7 +26,7 @@
 
     ./ffmpeg.nix
 
-    ./ollama.nix
+    # ./ollama.nix # comment this line, because ollama-app with homebrew module cask launches ollama service
   ];
 
   programs.nix-index-database.comma.enable = true; # for comma

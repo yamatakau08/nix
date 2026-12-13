@@ -27,6 +27,8 @@
       ## Claude Desktop is registered with auto_update: true
       ## Since upgrade is skipped, add greedy = true;
       { name = "claude"; greedy = true;} # Desktop
+
+      "ollama-app"
     ];
 
     masApps = {
