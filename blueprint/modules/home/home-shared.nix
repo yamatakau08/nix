@@ -25,13 +25,6 @@
     ./hunspell.nix # for Emacs ispell
     ./fzf.nix
     ./starship.nix
-  ]
-  ++ lib.optionals osConfig.nixpkgs.hostPlatform.isLinux [
-    ./anki.nix
-    ./scrcpy.nix
-    ./android-file-transfer.nix
-  ]
-  ++ lib.optionals osConfig.nixpkgs.hostPlatform.isDarwin [
   ];
 
 }

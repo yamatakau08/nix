@@ -32,5 +32,9 @@
 
     ./audacity.nix
     ./antigravity-ide-fhs.nix
+
+    ./anki.nix
+    ./scrcpy.nix
+    ./android-file-transfer.nix
   ];
 }
