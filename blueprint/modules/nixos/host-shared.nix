@@ -9,5 +9,5 @@
     pkgs.btop
   ]
   ++ (pkgs.lib.optionals pkgs.stdenv.hostPlatform.isLinux [ pkgs.vim ])
-  ++ (pkgs.lib.optionals pkgs.stdenv.hostPlatform.isDarwin [ pkgs.xbar ]);
+  ++ (pkgs.lib.optionals pkgs.stdenv.hostPlatform.isDarwin [ ]);
 }
