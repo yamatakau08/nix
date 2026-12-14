@@ -52,11 +52,11 @@
 
   # Select internationalisation properties.
   i18n.defaultLocale = "ja_JP.UTF-8";
-  # console = {
-  #   font = "Lat2-Terminus16";
-  #   keyMap = "us";
-  #   useXkbConfig = true; # use xkb.options in tty.
-  # };
+  console = {
+    # font = "Lat2-Terminus16";
+    keyMap = "jp106";
+    # useXkbConfig = true; # use xkb.options in tty.
+  };
 
   # added for IME
   i18n.inputMethod = {
@@ -161,8 +161,6 @@
   #
   # For more information, see `man configuration.nix` or https://nixos.org/manual/nixos/stable/options#opt-system.stateVersion .
   system.stateVersion = "26.11"; # Did you read the comment?
-
-  console.keyMap = "jp106";
 
   # for wlscreen-rec
   # suppress error message: [AVHWDeviceContext @ 0x644082fe9ec0] Failed to initialise VAAPI connection: -1 (unknown libva error).
