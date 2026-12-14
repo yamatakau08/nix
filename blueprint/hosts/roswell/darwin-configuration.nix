@@ -11,7 +11,7 @@
 
   nixpkgs.hostPlatform = "aarch64-darwin";
 
-  users.users.yama.home = /Users/yama;
+  users.users.yama.home = "/Users/yama";
 
   # homebrew など、ユーザー単位で動作する機能が参照する。
   # 未設定だと homebrew.enable が assertion で失敗する。
