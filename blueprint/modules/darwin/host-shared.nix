@@ -8,4 +8,8 @@
   environment.systemPackages = [
     pkgs.btop
   ];
+
+  imports = [
+    ./screencapture.nix
+  ];
 }
