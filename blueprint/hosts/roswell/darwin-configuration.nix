@@ -2,7 +2,7 @@
 {
 
   imports = [
-    inputs.self.nixosModules.host-shared
+    inputs.self.darwinModules.host-shared
     ./finder.nix
     ./fonts.nix
     ./homebrew.nix
