@@ -16,6 +16,7 @@
       ./open-webui.nix
     ];
 
+  # Pre-blueprint setting; also in host-shared.nix (duplication is harmless).
   nix.settings.experimental-features = [
     "nix-command"
     "flakes"
