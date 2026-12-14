@@ -11,12 +11,12 @@ let
   pkgs-unstable = import inputs.nixpkgs {
     inherit system;
     config.allowUnfree = true;
-    overlays = [
-      (final: prev: {
-        # Fix build failure caused by fish 4.x completion generation bug
-        fish = pkgs-25_11.fish;
-      })
-    ];
+    # overlays = [
+    #   (final: prev: {
+    #     # Fix build failure caused by fish 4.x completion generation bug
+    #     fish = pkgs-25_11.fish;
+    #   })
+    # ];
   };
 in
 {
