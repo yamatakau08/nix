@@ -31,5 +31,6 @@
     ./slurp.nix
 
     ./audacity.nix
+    ./antigravity-ide-fhs.nix
   ];
 }
