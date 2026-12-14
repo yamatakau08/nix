@@ -29,6 +29,7 @@
       { name = "claude"; greedy = true;} # Desktop
 
       "ollama-app"
+      "antigravity-ide"
     ];
 
     masApps = {
