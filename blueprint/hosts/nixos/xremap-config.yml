@@ -16,13 +16,15 @@ keymap:
 
   - name: Obsidian
     application:
-      only: [ obsidian ]
+      # only: [ md.obsidian.Obsidian ] # effect
+      # only: [ /obsidian/ ] # effect
+      only: [ /(?i)obsidian/ ] # effect
     remap:
       C-s: C-f
 
   - name: Chromium
     application:
-      only: [ chromium-browser ]
+      only: [ /chrome/, chromium-browser ]
     remap:
       # https://github.com/xremap/xremap/blob/bb8d3460d1578548978a7d3ae39ea462b04e5b9e/example/config.yml#L78
       C-s: C-f

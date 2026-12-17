@@ -1,6 +1,10 @@
 { pkgs, inputs, ... }:
 
 {
+  environment.systemPackages = with pkgs; [
+    xremap
+  ];
+
   imports = [
     # Requires `xremap-flake` (`github:xremap/nix-flake`) to be defined in `flake.nix` `inputs`.
     inputs.xremap-flake.nixosModules.default
