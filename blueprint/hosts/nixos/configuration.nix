@@ -14,6 +14,7 @@
       ./niri.nix
       ./ddcutil.nix
       ./open-webui.nix
+      ./xremap-niri.nix
     ];
 
   # Pre-blueprint setting; also in host-shared.nix (duplication is harmless).
