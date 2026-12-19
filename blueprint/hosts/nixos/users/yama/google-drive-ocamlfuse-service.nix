@@ -1,10 +1,6 @@
 { config, pkgs, inputs, ... }:
 
 {
-  home.packages = with pkgs; [
-    google-drive-ocamlfuse
-  ];
-
   # Configuration for the systemd user service
   systemd.user.services.google-drive-mount = {
     Unit = {
