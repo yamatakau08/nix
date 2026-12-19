@@ -218,7 +218,7 @@
     "nixos-hardware": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-25_11"
+          "nixpkgs"
         ]
       },
       "locked": {

@@ -28,7 +28,7 @@ in
     modules = [
       ./configuration.nix
       inputs.nixos-hardware.nixosModules.apple-t2
-      ./linux-t2-from-25_11.nix
+      # ./linux-t2-from-25_11.nix
       inputs.home-manager.nixosModules.home-manager # home-manager: unstable
       {
         home-manager.useGlobalPkgs = true;
