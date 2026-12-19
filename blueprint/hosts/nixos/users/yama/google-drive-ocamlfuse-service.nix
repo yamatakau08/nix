@@ -21,7 +21,8 @@
       # Start the mount process. %h is a systemd specifier that expands to the user's home directory
       ExecStart = "${pkgs.google-drive-ocamlfuse}/bin/google-drive-ocamlfuse %h/gdrive";
       # Unmount the drive when the service stops
-      ExecStop = "/run/current-system/sw/bin/fusermount -u %h/gdrive";
+      #ExecStop = "/run/current-system/sw/bin/fusermount -u %h/gdrive";
+      ExecStop = "-/run/wrappers/bin/fusermount3 -uz %h/gdrive";
       Restart = "on-failure";
       RestartSec = "10s";
     };
