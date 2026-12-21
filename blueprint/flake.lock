@@ -150,6 +150,27 @@
         "type": "github"
       }
     },
+    "hyprsaver": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1796853084,
+        "narHash": "sha256-wU21lJZlHOyyhvQ+Ni1WeYdSZmvCjfXffpBhOysdmIE=",
+        "owner": "maravexa",
+        "repo": "hyprsaver",
+        "rev": "3e2ec0c2a2f68aad688f0f3bc4aae0f9c4bf90c3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "maravexa",
+        "repo": "hyprsaver",
+        "type": "github"
+      }
+    },
     "mac-app-util": {
       "inputs": {
         "cl-nix-lite": "cl-nix-lite",
@@ -365,6 +386,7 @@
       "inputs": {
         "blueprint": "blueprint",
         "home-manager": "home-manager",
+        "hyprsaver": "hyprsaver",
         "mac-app-util": "mac-app-util",
         "nix-darwin": "nix-darwin",
         "nix-index-database": "nix-index-database",
@@ -373,6 +395,27 @@
         "nixpkgs-25_11": "nixpkgs-25_11",
         "nixpkgs-stable": "nixpkgs-stable",
         "xremap-flake": "xremap-flake"
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "hyprsaver",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1788591095,
+        "narHash": "sha256-Vh+BeLWfbTT9AecazIsQ/Tkg/RzJeX3lEduANf256WA=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "c361047d3a538f547f1617bb6b410411929ac9cc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
       }
     },
     "systems": {

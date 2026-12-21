@@ -15,6 +15,7 @@
     ./brightnessctl.nix
     ./hypridle.nix
     ./hyprlock.nix
+    ./hyprsaver.nix
 
     ./sqlite.nix # for Emacs my eced package
     ./dbeaver-bin.nix
