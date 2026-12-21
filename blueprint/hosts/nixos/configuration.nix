@@ -169,4 +169,6 @@
     ];
   };
 
+  # Avoid slow shutdown/reboot caused by applesmc init failure
+  boot.blacklistedKernelModules = [ "applesmc" ];
 }
