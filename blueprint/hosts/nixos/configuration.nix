@@ -11,7 +11,7 @@
 
     ./hardware-configuration.nix # Include the results of the hardware scan.
     inputs.nixos-hardware.nixosModules.apple-t2
-    ./linux-t2-from-25_11.nix
+    # ./linux-t2-from-25_11.nix # # fallback: 25.11 kernel if the module kernel breaks
     ./brcm-firmware.nix
 
     ./fonts.nix
