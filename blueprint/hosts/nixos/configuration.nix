@@ -80,6 +80,7 @@
 
   services.displayManager.regreet = {
     enable = true;
+    cageArgs = ["-s" "-m" "last"];
     extraCss = ''
       window {
         background-image: url("file://${pkgs.nixos-artwork.wallpapers."watersplash".gnomeFilePath}");
