@@ -13,6 +13,7 @@
     inputs.nixos-hardware.nixosModules.apple-t2
     # ./linux-t2-from-25_11.nix # # fallback: 25.11 kernel if the module kernel breaks
     ./brcm-firmware.nix
+    ./libinput.nix
 
     ./fonts.nix
     ./niri.nix
