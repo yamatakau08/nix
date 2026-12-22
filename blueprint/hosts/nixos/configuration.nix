@@ -5,17 +5,22 @@
 { config, lib, pkgs, inputs, ... }:
 
 {
-  imports =
-    [ # Include the results of the hardware scan.
-      inputs.self.nixosModules.host-shared
-      ./hardware-configuration.nix
-      ./brcm-firmware.nix
-      ./fonts.nix
-      ./niri.nix
-      ./ddcutil.nix
-      ./open-webui.nix
-      ./xremap-niri.nix
-    ];
+  imports = [
+    # Shared policy for all NixOS hosts
+    inputs.self.nixosModules.host-shared
+
+    ./hardware-configuration.nix # Include the results of the hardware scan.
+    inputs.nixos-hardware.nixosModules.apple-t2
+    ./linux-t2-from-25_11.nix
+    ./brcm-firmware.nix
+
+    ./fonts.nix
+    ./niri.nix
+    ./xremap-niri.nix
+    ./ddcutil.nix
+
+    ./open-webui.nix
+  ];
 
   # Pre-blueprint setting; also in host-shared.nix (duplication is harmless).
   nix.settings.experimental-features = [
