@@ -75,8 +75,21 @@
   # Enable the X11 windowing system.
   services.xserver.enable = true;
 
+  # services.xserver.displayManager.lightdm.enable = true; # the console flash when handing over from LightDM's X greeter to niri
+  services.displayManager.defaultSession = "niri";
+
+  services.displayManager.regreet = {
+    enable = true;
+    extraCss = ''
+      window {
+        background-image: url("file://${pkgs.nixos-artwork.wallpapers."watersplash".gnomeFilePath}");
+        background-size: cover;
+        background-position: center;
+      };
+    '';
+  };
+
   # Enable the Budgie Desktop environment.
-  services.xserver.displayManager.lightdm.enable = true;
   services.desktopManager.budgie.enable = true;
 
   # Configure keymap in X11
