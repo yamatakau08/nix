@@ -37,5 +37,7 @@
     ./anki.nix
     ./scrcpy.nix
     ./android-file-transfer.nix
+
+    ./pwvucontrol.nix
   ];
 }
