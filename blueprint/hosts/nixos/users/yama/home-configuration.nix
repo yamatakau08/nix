@@ -39,5 +39,6 @@
     ./android-file-transfer.nix
 
     ./pwvucontrol.nix
+    ./gnumake.nix
   ];
 }

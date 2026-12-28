@@ -156,8 +156,8 @@
   };
 
   # Open ports in the firewall.
-  # networking.firewall.allowedTCPPorts = [ ... ];
-  # networking.firewall.allowedUDPPorts = [ ... ];
+  networking.firewall.allowedTCPPorts = [ 8765 ];
+  networking.firewall.allowedUDPPorts = [ 1901 ];
   # Or disable the firewall altogether.
   # networking.firewall.enable = false;
 
