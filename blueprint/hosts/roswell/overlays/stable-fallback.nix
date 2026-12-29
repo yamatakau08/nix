@@ -23,4 +23,5 @@ in
   inherit (stable) musescore;
   inherit (stable) audacity;
   inherit (stable) colima; # for docker
+  inherit (stable) wezterm;
 }
