@@ -19,7 +19,7 @@ in
   #   https://github.com/NixOS/nixpkgs/issues/540682 (修正 PR #540762 は未マージ)
   # stable も同じ 0.41.0 で、しかもビルド済みがキャッシュにある。
   # PR がマージされて unstable に入ったら、この行を消す。
-  inherit (stable) mpv mpv-unwrapped;
+  # inherit (stable) mpv mpv-unwrapped;
   inherit (stable) musescore;
   inherit (stable) audacity;
   inherit (stable) colima; # for docker
