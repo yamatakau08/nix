@@ -30,6 +30,7 @@
 
       "ollama-app"
       "antigravity-ide"
+      "karabiner-elements"
     ];
 
     masApps = {

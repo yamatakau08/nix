@@ -19,7 +19,7 @@
     # ./claude-code.nix
     # ./freetube.nix # due to build error (macOS codesign, upstream unresolved)
 
-    ./karabiner-elements.nix
+    # ./karabiner-elements.nix
 
     ./duckdb.nix
     ./dbeaver-bin.nix
